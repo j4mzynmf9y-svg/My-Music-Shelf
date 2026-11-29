@@ -79,6 +79,29 @@
     <p>元諜報員で、現在は何でも屋として活動。響きのある低音ボイスや朗読が魅力。真面目でしっかり者ながら、ノリの良さや鋭いツッコミも素敵！</p>
   </div>
 </section>
+  <section>
+  <h2>MY FAVORITE</h2>
+  <p>今日のおすすめ曲はどれかな？</p>
+
+  <button onclick="recommendSong()">おすすめの一曲</button>
+
+  <p id="recommend"></p>
+</section>
+
+<script>
+  function recommendSong() {
+    const songs = [
+      "愛罠Get U",
+      "逆に的なI LOVE YOU",
+      "Spacecraft"
+    ];
+
+    const random = Math.floor(Math.random() * songs.length);
+
+    document.getElementById("recommend").textContent =
+      "今日のおすすめは「" + songs[random] + "」！";
+  }
+</script>
 </body>
   <section>
   <h2>MUSIC</h2>
